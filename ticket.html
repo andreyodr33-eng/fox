@@ -112,7 +112,7 @@ ctx.strokeStyle = "#75e68a";
 ctx.lineWidth = 8;
 ctx.strokeRect(15, 15, 870, 530);
 
-// Название игры
+
 // Логотип лисички
 ctx.drawImage(logo, 40, 42, 85, 85);
 
@@ -125,7 +125,7 @@ ctx.fillText("HORSE RACE", 450, 135);
 // Заголовок
 ctx.fillStyle = "#ffffff";
 ctx.font = "bold 48px Arial";
-ctx.fillText("БИЛЕТ УЧАСТНИКА", 450, 210);
+ctx.fillText("PARTICIPANT TICKET", 450, 210);
 
 // Разделительная линия
 ctx.strokeStyle = "#75e68a";
@@ -139,7 +139,7 @@ ctx.stroke();
 ctx.textAlign = "left";
 ctx.fillStyle = "#ffffff";
 ctx.font = "bold 40px Arial";
-ctx.fillText("ЗАЕЗД №", 100, 345);
+ctx.fillText("RACE №", 100, 345);
 
 ctx.textAlign = "right";
 ctx.fillStyle = "#75e68a";
@@ -150,7 +150,7 @@ ctx.fillText(String(race), 590, 345);
 ctx.textAlign = "left";
 ctx.fillStyle = "#ffffff";
 ctx.font = "bold 40px Arial";
-ctx.fillText("ЛОШАДЬ №", 100, 445);
+ctx.fillText("HORSE №", 100, 445);
 
 ctx.textAlign = "right";
 ctx.fillStyle = "#75e68a";
@@ -226,7 +226,7 @@ link.remove();
 
 setTimeout(() => URL.revokeObjectURL(url), 10000);
 
-message.textContent = "Билет сохранён.";
+message.textContent = "Ticket Saved.";
 } catch (error) {
 message.textContent = "Не удалось сохранить билет.";
 console.error(error);
